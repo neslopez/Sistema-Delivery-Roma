@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Delivery Roma – Cierre de caja</title>
+<link rel="stylesheet" href="estilos.css?v=1.0.1">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#000000">
+</head>
+
+<!-- jsPDF -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+<body>
+
+<header class="barra">
+  <img src="logo.png" class="logo">
+</header>
+
+<!-- 🔴 NAVEGACIÓN CORRECTA -->
+<nav class="nav-app">
+  <a href="index.html" class="nav-btn">⬅ Volver a elaboraciones</a>
+</nav>
+
+<main class="layout">
+
+<section class="panel">
+  <h2>Cierre de caja</h2>
+
+  <div class="fila">
+    <label>Producto</label>
+    <select id="productoSelect"></select>
+  </div>
+
+  <div class="fila">
+    <label>Cantidad vendida</label>
+    <input type="number" id="cantidadVenta" value="1" min="1">
+  </div>
+
+  <button id="btnAgregarVenta">Agregar venta</button>
+</section>
+
+<section class="panel">
+  <h3>Ventas del día</h3>
+  <p id="fechaCierre" class="fecha"></p>
+  <ul id="listaVentas"></ul>
+</section>
+
+<section class="panel">
+  <h3>Totales</h3>
+
+  <p>Total ventas: $<span id="totalVentas">0.00</span></p>
+  <p>Total costos: $<span id="totalCostos">0.00</span></p>
+  <p>Ganancia total: $<span id="totalGanancia">0.00</span></p>
+
+  <button id="btnCerrarCaja">Cerrar caja y exportar PDF</button>
+</section>
+
+</main>
+
+<script src="cierre.js?v=1.0.1"></script>
+</body>
+</html>
